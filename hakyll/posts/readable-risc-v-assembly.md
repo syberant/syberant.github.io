@@ -212,6 +212,12 @@ We could add types and e.g. overload operators (like `+`, `+=`, etc.) to emit di
 
 [High Level Assembly](https://en.wikipedia.org/wiki/High_Level_Assembly) could also provide/spark useful ideas.
 
+- <https://tarides.com/blog/2026-11-26-wax/>
+- <https://github.com/raphlinus/symbolasm>
+- <https://github.com/project-everest/vale>
+- <https://github.com/jasmin-lang/jasmin>
+- <https://codeberg.org/catseye/SixtyPical>
+
 ### Properties
 We might sometimes want to know (or prove) certain properties about our assembly.
 

@@ -75,3 +75,8 @@ Gaining access to such a collection is of course a pirate site's wet dream.
 Publishers might be very afraid of it.
 But I'd argue almost all books are *already* pretty easily available on pirate sites.
 The loss isn't as bad as it seems, it mostly makes it a lot more convenient to just pay for your books.
+
+<!--
+## Real life examples
+- https://sacred-texts.com/shop/usb
+-->

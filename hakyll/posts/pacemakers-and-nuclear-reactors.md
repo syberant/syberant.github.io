@@ -15,6 +15,7 @@ My own favorite programming language, Rust, has multiple popular methods of doin
 <!-- https://jtjlehi.github.io/2026/06/25/novel-rust-error-handling.html -->
 <!-- https://burntsushi.net/rust-error-handling/ -->
 <!-- https://blog.logrocket.com/error-handling-rust/ -->
+<!-- https://mcmah309.github.io/posts/the-missing-piece-in-rust-error-handling/ -->
 
 But there is one thing that seems to be universally important.
 You should ask yourself: Where does my usecase fall on the spectrum between pacemakers and nuclear reactors?
